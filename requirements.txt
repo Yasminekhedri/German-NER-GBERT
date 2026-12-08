@@ -1,0 +1,6 @@
+transformers==4.51.3
+huggingface-hub==0.36.2
+tokenizers==0.21.4
+numpy<3
+seqeval==1.2.2
+accelerate>=1.0,<2

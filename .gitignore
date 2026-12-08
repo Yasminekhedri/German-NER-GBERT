@@ -1,0 +1,16 @@
+.venv/
+data/
+__pycache__/
+*.pyc
+checkpoint/
+checkpoint-*/
+smoke_model/
+smoke_model_runs/
+*_runs/
+*.zip
+*.safetensors
+*.bin
+*.pt
+*.pth
+.env
+.ipynb_checkpoints/
